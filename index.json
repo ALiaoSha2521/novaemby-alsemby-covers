@@ -9,6 +9,19 @@
       "author": "ALSemby",
       "versions": [
         {
+          "version": "0.4.3",
+          "protocol": 1,
+          "platforms": [
+            "linux/amd64",
+            "linux/arm64"
+          ],
+          "url": "https://github.com/ALiaoSha2521/novaemby-alsemby-covers/releases/download/alsemby-covers-v0.4.3/alsemby-covers-0.4.3.zip",
+          "sha256": "5b3ed238e60d35a90f427876afacb1b1c965a6b128742414af084682e31643bb",
+          "size": 32498888,
+          "changelog": "修复入库自动刷新和批量制作中媒体库列表显示不全的问题。",
+          "releasedAt": 1796058700
+        },
+        {
           "version": "0.4.2",
           "protocol": 1,
           "platforms": [
@@ -18,8 +31,8 @@
           "url": "https://github.com/ALiaoSha2521/novaemby-alsemby-covers/releases/download/alsemby-covers-v0.4.2/alsemby-covers-0.4.2.zip",
           "sha256": "44c32b83c40100c433dcfc9bef6f649a67a611de6532b0da2aca345e98bc7249",
           "size": 32498875,
-          "releasedAt": 1796057461,
-          "changelog": "首个仓库发行版，支持 18 套静态模板、标题翻译、字体导入、批量应用与入库自动刷新。"
+          "changelog": "首个仓库发行版，支持 18 套静态模板、标题翻译、字体导入、批量应用与入库自动刷新。",
+          "releasedAt": 1796057461
         }
       ]
     }
